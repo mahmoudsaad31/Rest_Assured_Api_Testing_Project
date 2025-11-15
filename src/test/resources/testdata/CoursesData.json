@@ -1,0 +1,46 @@
+[
+    {
+      "test": "Starting test : Adding new course with valid token",
+      "TOKEN": "valid",
+      "title": "Rest Assured Course",
+      "describtion": "Full RestAssured Course from zero in arabic",
+      "type": "automation",
+      "language": "java",
+      "expectedStatus": 201,
+      "expectedStatusString": "Created",
+      "assertion": "Rest Assured Course"
+    },
+    {
+      "test": "Starting test : Adding new course with invalid token",
+      "TOKEN": "invalid",
+      "title": "Rest Assured Course",
+      "describtion": "Full RestAssured Course from zero in arabic",
+      "type": "automation",
+      "language": "java",
+      "expectedStatus": 401,
+      "expectedStatusString": "Unauthorized",
+      "assertion": "\"invalid token\""
+    },
+    {
+      "test": "Starting test : Adding new course with empty token",
+      "TOKEN": "empty",
+      "title": "Rest Assured Course",
+      "describtion": "Full RestAssured Course from zero in arabic",
+      "type": "automation",
+      "language": "java",
+      "expectedStatus": 401,
+      "expectedStatusString": "Unauthorized",
+      "assertion": "\"Missing token\""
+    },
+    {
+      "test": "Starting test : Adding new course with expired token",
+      "TOKEN": "expired",
+      "title": "Rest Assured Course",
+      "describtion": "Full RestAssured Course from zero in arabic",
+      "type": "automation",
+      "language": "java",
+      "expectedStatus": 401,
+      "expectedStatusString": "Unauthorized",
+      "assertion": "\"jwt expired\""
+    }
+  ]

@@ -1,0 +1,76 @@
+[
+  {
+    "test": "Starting test : Login with not Registered email ",
+
+    "email": "mahmoudsaad1234@gmail.com",
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Cannot find user\""
+  },
+
+  {
+    "test": "Starting test : Login with invalid email format",
+
+    "email": "mahmoudsaad@.com",
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email format is invalid\""
+  },
+  {
+    "test": "Starting test : Login without email field",
+
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+  {
+    "test": "Starting test : Login with empty email",
+
+    "email": "",
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+
+  {
+    "test": "Starting test : Login without password field",
+
+    "email": "mahmoudsaad@gmail.com",
+
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+  {
+    "test": "Starting test : Login with empty password",
+
+    "email": "mahmoudsaad@gmail.com",
+    "password": "",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+  {
+    "test": "Starting test : Login with wrong password",
+
+    "email": "mahmoudsaad@gmail.com",
+    "password": "12345678",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Incorrect password\""
+  },
+
+  {
+    "test": "Starting test : Login with valid email and password",
+
+    "email": "mahmoudsaad@gmail.com",
+    "password": "Test123!",
+    "expectedStatus": 200,
+    "expectedStatusString": "OK",
+    "expectedMessage": "logged in successfully"
+  }
+]

@@ -1,0 +1,46 @@
+[
+  {
+    "test": "Starting test : modifying new course with valid token",
+    "TOKEN": "valid",
+    "title": "modified Rest Assured Course",
+    "describtion": "modified Full RestAssured Course from zero in arabic",
+    "type": "modified automation",
+    "language": "modified java",
+    "expectedStatus": 200,
+    "expectedStatusString": "OK",
+    "assertion": "modified Rest Assured Course"
+  },
+  {
+    "test": "Starting test : modifying new course with invalid token",
+    "TOKEN": "invalid",
+    "title": "modified Rest Assured Course",
+    "describtion": "modified Full RestAssured Course from zero in arabic",
+    "type": "modified automation",
+    "language": "modified java",
+    "expectedStatus": 401,
+    "expectedStatusString": "Unauthorized",
+    "assertion": "\"invalid token\""
+  },
+  {
+    "test": "Starting test : modifying new course with empty token",
+    "TOKEN": "empty",
+    "title": "modified Rest Assured Course",
+    "describtion": "modified Full RestAssured Course from zero in arabic",
+    "type": "modified automation",
+    "language": "modified java",
+    "expectedStatus": 401,
+    "expectedStatusString": "Unauthorized",
+    "assertion": "\"Missing token\""
+  },
+  {
+    "test": "Starting test : modifying new course with expired token",
+    "TOKEN": "expired",
+    "title": "modified Rest Assured Course",
+    "describtion": "modified Full RestAssured Course from zero in arabic",
+    "type": "modified automation",
+    "language": "modified java",
+    "expectedStatus": 401,
+    "expectedStatusString": "Unauthorized",
+    "assertion": "\"jwt expired\""
+  }
+]

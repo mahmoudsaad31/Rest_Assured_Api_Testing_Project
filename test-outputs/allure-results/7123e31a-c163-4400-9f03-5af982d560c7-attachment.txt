@@ -1,0 +1,109 @@
+[INFO] -  Test Execution Start :
+[INFO] - Cleaned directory successfully: test-outputs\allure-results
+[WARN] - Could not clean directory (maybe it's in use?): test-outputs\Logs
+[INFO] - [TestNG] Running:
+  C:\Users\mahmo\IdeaProjects\RestAssuredApiTestingProject\testng.xml
+
+[INFO] - Logs attached to Allure report
+[INFO] - Starting test : Signup with already registered email
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with invalid email format 
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup without email field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with empty email
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup without password field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with empty password
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with empty email and password
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Logs attached to Allure report
+[INFO] - Starting test : Login with not Registered email 
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with invalid email format
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login without email field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with empty email
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login without password field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with empty password
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with wrong password
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with valid email and password
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Logs attached to Allure report
+[INFO] - Starting test : add_new_user
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Add_new_user
+[INFO] - Starting test : modify user data
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : modify_user_with_all_cases
+[INFO] - Starting test : modify user data with empty token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : modify_user_with_all_cases
+[INFO] - Starting test : modify user data with invalid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : modify_user_with_all_cases
+[INFO] - Starting test : modify user data with expired token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : modify_user_with_all_cases
+[INFO] - test getting specific User with valid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_specific_user_with_all_cases
+[INFO] - test getting not existing User with valid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_specific_user_with_all_cases
+[INFO] - test getting specific User with invalid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_specific_user_with_all_cases
+[INFO] - test getting specific User with empty token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_specific_user_with_all_cases
+[INFO] - test getting specific User with expired token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_specific_user_with_all_cases
+[INFO] - test deleting User with valid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : delete_user_with_all_cases
+[INFO] - test deleting unexisting User with valid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : delete_user_with_all_cases
+[INFO] - test deleting User with invalid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : delete_user_with_all_cases
+[INFO] - test deleting User with empty token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : delete_user_with_all_cases
+[INFO] - test deleting User with expired token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : delete_user_with_all_cases
+[INFO] - test getting All Users with valid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_all_users_with_all_cases
+[INFO] - test getting All Users with invalid token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_all_users_with_all_cases
+[INFO] - test getting All Users with empty token
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : get_all_users_with_all_cases
+[INFO] - test getting All Users with expired token

@@ -1,0 +1,81 @@
+[
+  {
+    "test" : "Starting test : Signup with already registered email",
+    "First_name": "Mahmoud",
+    "Last_name": "Saad",
+    "Job_title": "Testing Engineer",
+    "email": "mahmoudsaad@gmail.com",
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email already exists\""
+  },
+  {
+    "test": "Starting test : Signup with invalid email format ",
+    "First_name": "Mahmoud",
+    "Last_name": "Saad",
+    "Job_title": "Testing Engineer",
+    "email": "mahmoudsaad@.com",
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email format is invalid\""
+  },
+  {
+    "test": "Starting test : Signup without email field",
+    "First_name": "Mahmoud",
+    "Last_name": "Saad",
+    "Job_title": "Testing Engineer",
+
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+  {
+    "test": "Starting test : Signup with empty email",
+    "First_name": "Mahmoud",
+    "Last_name": "Saad",
+    "Job_title": "Testing Engineer",
+    "email": "",
+    "password": "Test123!",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+
+  {
+    "test": "Starting test : Signup without password field",
+    "First_name": "Mahmoud",
+    "Last_name": "Saad",
+    "Job_title": "Testing Engineer",
+    "email": "mahmoud1234@gmail.com",
+
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+  {
+    "test": "Starting test : Signup with empty password",
+    "First_name": "Mahmoud",
+    "Last_name": "Saad",
+    "Job_title": "Testing Engineer",
+    "email": "mahmoud1234@gmail.com",
+    "password": "",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  },
+  {
+    "test": "Starting test : Signup with empty email and password",
+    "First_name": "Mahmoud",
+    "Last_name": "Saad",
+    "Job_title": "Testing Engineer",
+    "email": "",
+    "password": "",
+    "expectedStatus": 400,
+    "expectedStatusString": "Bad Request",
+    "expectedMessage": "\"Email and password are required\""
+  }
+
+]

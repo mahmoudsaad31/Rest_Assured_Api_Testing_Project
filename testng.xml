@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test name="MyTests" preserve-order="true">
+        <classes>
+            <class name="testCases.RegisterationTests"/>
+            <class name="testCases.LoginTests"/>
+            <class name="testCases.UserTests"/>
+            <class name="testCases.CoursesTests"/>
+            <class name="testCases.E2ETests"/>
+        </classes>
+    </test>
+</suite>

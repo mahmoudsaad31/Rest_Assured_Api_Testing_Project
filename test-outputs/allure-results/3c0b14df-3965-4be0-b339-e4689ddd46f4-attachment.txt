@@ -1,0 +1,8 @@
+[INFO] -  Test Execution Start :
+[INFO] - Cleaned directory successfully: test-outputs\allure-results
+[WARN] - Could not clean directory (maybe it's in use?): test-outputs\Logs
+[INFO] - [TestNG] Running:
+  C:\Users\mahmo\IdeaProjects\RestAssuredApiTestingProject\testng.xml
+
+[INFO] - Logs attached to Allure report
+[INFO] - Starting test : Signup with already registered email

@@ -1,0 +1,45 @@
+[INFO] -  Test Execution Start :
+[INFO] - Cleaned directory successfully: test-outputs\allure-results
+[WARN] - Could not clean directory (maybe it's in use?): test-outputs\Logs
+[INFO] - [TestNG] Running:
+  C:\Users\mahmo\IdeaProjects\RestAssuredApiTestingProject\testng.xml
+
+[INFO] - Logs attached to Allure report
+[INFO] - Starting test : Signup with already registered email
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with invalid email format 
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup without email field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with empty email
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup without password field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with empty password
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Starting test : Signup with empty email and password
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : register_With_All_invalid_Cases
+[INFO] - Logs attached to Allure report
+[INFO] - Starting test : Login with not Registered email 
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with invalid email format
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login without email field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with empty email
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login without password field
+[INFO] - Logs attached to Allure report
+[INFO] - Test passed Successfully : Login_With_All_Cases
+[INFO] - Starting test : Login with empty password

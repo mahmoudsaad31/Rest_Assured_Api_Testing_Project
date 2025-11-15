@@ -1,0 +1,51 @@
+[
+  {
+    "test" : "Starting test : modify user data",
+    "TOKEN": "valid",
+    "First_name": "Mostafa",
+    "Last_name": "ahmed",
+    "Job_title": "automation tester",
+    "email": "mahmoud",
+    "password": "Test123!",
+    "expectedStatus": 200,
+    "expectedStatusString": "OK",
+    "expectedMessage": "modified Successfully"
+  },
+  {
+    "test" : "Starting test : modify user data with empty token",
+    "TOKEN": "empty",
+    "First_name": "Mostafa",
+    "Last_name": "ahmed",
+    "Job_title": "automation tester",
+    "email": "mahmoud",
+    "password": "Test123!",
+    "expectedStatus": 401,
+    "expectedStatusString": "Unauthorized",
+    "expectedMessage": "\"Missing token\""
+  },
+  {
+    "test" : "Starting test : modify user data with invalid token",
+    "TOKEN": "invalid",
+    "First_name": "Mostafa",
+    "Last_name": "ahmed",
+    "Job_title": "automation tester",
+    "email": "mahmoud",
+    "password": "Test123!",
+    "expectedStatus": 401,
+    "expectedStatusString": "Unauthorized",
+    "expectedMessage": "\"invalid token\""
+  },
+  {
+    "test" : "Starting test : modify user data with expired token",
+    "TOKEN": "expired",
+    "First_name": "Mostafa",
+    "Last_name": "ahmed",
+    "Job_title": "automation tester",
+    "email": "mahmoud",
+    "password": "Test123!",
+    "expectedStatus": 401,
+    "expectedStatusString": "Unauthorized",
+    "expectedMessage": "\"jwt expired\""
+  }
+
+  ]
